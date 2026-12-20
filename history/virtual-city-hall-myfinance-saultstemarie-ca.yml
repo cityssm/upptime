@@ -1,7 +1,7 @@
 url: https://myfinance.saultstemarie.ca/vch/
-status: up
-code: 200
-responseTime: 7637
-lastUpdated: 2026-12-20T01:40:27.130Z
+status: down
+code: 500
+responseTime: 319
+lastUpdated: 2026-12-20T19:00:02.934Z
 startTime: 2021-09-15T14:16:38.000Z
 generator: Upptime <https://github.com/upptime/upptime>
